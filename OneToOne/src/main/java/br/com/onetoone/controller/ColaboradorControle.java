@@ -1,0 +1,30 @@
+package br.com.onetoone.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import br.com.onetoone.models.Colaborador;
+import br.com.onetoone.repository.ColaboradorRepositorio;
+
+@RestController
+@RequestMapping("/colaboradores")
+public class ColaboradorControle {
+
+    @Autowired
+    private ColaboradorRepositorio colaboradorRepositorio;
+
+    @GetMapping("/listar")
+    public Iterable<Colaborador> listar() {
+        return colaboradorRepositorio.findAll();
+    }
+
+    @PostMapping("/cadastrar")
+    public Colaborador cadastrar(@RequestBody Colaborador colaborador) {
+        return colaboradorRepositorio.save(colaborador);
+    }
+
+}

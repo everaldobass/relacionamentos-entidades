@@ -7,10 +7,7 @@
 - Lombok
 - Spring Web Web
 - Spring Data JPA
-
 - 03 - Estruturando projeto
-
-
 ### Configurar o properties
 ```
 # Configuração do Servidor
@@ -29,7 +26,6 @@ spring.jpa.properties.hibernate.format_sql=true
 # Desabilitar a feature do Hibernate que tenta buscar informações de banco de dados
 spring.jpa.properties.hibernate.jdbc.lob.non_contextual_creation=true
 ```
-
 # Pom xml
 ```
       <!-- SQLite JDBC Driver -->
@@ -48,19 +44,24 @@ spring.jpa.properties.hibernate.jdbc.lob.non_contextual_creation=true
 ```
 - 04 - Criando modelo de Cargo
 - 05 - Criando modelo de Colaborador
-
 - 06 - Criando Repositórios
+- 07 - Controle de cargo
+- 08 - Teste controle de cargo
+- 09 - Controle de colaborador
+- 10 - Teste controle de colaborador
 
-- 07 - Modelo para validar requisições - Aqui
-- 08 - Serviço para listar produtos
-- 09 - Rota para Listar produtos
-- 10 - Serviço para cadastrar produtos
-- 11 - Rota para cadastrar produtos
-- 12 - Serviço para remover produtos
-- 13 - Rota para alterar produtos
-- 14 - Serviço para remover produtos
-- 15 - Rota para remover produtos
-- 16 - CORS
+### OneToMany
+- 11 - Relacionamento OneToMany
+- 12 - Criando os modelos de postagem e comentarios
+- 13 - Implementando o relacionamento OneToMany
+
+- 14 - Criando os repositorios postagem e comentários
+- 15 - Criando o controle de comentários
+- 16 - Testando o controle de comentários
+- 17 - Criando o controle de postagens
+- 18 - Testando o controle de postagens
+
+### ManyToMany
 
 ### Spring Boot e React 
 - 17 - Criando projeto React
