@@ -64,4 +64,10 @@ spring.jpa.properties.hibernate.jdbc.lob.non_contextual_creation=true
 ### ManyToMany
 
 ### Spring Boot e React 
-- 17 - Criando projeto React
+- 19 - Relacionamento ManyToMany
+- 20 - Criando os modelos Aluno e Curso
+- 21 - Implementando o relacionamento ManyToMany
+- 22 - MappedBY JoinTable e JoinColumn
+- 23 - Criando os repositórios Aluno e Curso
+- 24 - Testando projeto ManyToMany
+- 25 - Considerações Final
